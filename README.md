@@ -8,6 +8,7 @@
 | | |
 |---|---|
 | 🎬 這位員工的故事 | AI 劇場 F28《取消訂閱》 https://youtu.be/Ai2Q38OHzco |
+| 📱 1 分鐘看它會做什麼 | Short https://youtu.be/lAkN5VcH8TU |
 | ▶️ AI 劇場播放清單 | https://www.youtube.com/playlist?list=PLHfrjDVEc8Ts |
 | 🗂 全部數位員工 | https://github.com/emilyduet/ai-theater-agents |
 
