@@ -1,5 +1,9 @@
 # 扣款盤點助理｜數位員工 Skill（AI 劇場 F28）
 
+**訂閱扣款盤點 AI：找出每月固定扣款、整理取消步驟，你沒說取消就不取消。**
+
+*AI subscription auditor: finds recurring monthly charges and lists the cancellation steps. It never cancels anything you did not explicitly ask to cancel. (UI and sample data in Traditional Chinese.)*
+
 > **先有雞還是先有蛋？先有 demo，還是先有劇場？**
 > 我們先拍了 AI 劇場 F28《取消訂閱》，再把片裡的 AI 員工，做成你自己的 AI 可以裝上的 Skill。
 
